@@ -1,0 +1,5 @@
+€}q(Ucache_filenameqU‰/home/rico/Documents/PHD/2015/workspace/catkin_ws/src/object_recognition/data/object_cache_new/sharpie_accent_tank_style_highlighters.pklqU
+mask_sizesq]U	filenamesq}q(Udataq]Uimageq]Umaskq	]uUnameq
+U&sharpie_accent_tank_style_highlightersqUfeaturesq}q(U
+dist2shelfq]U
+saturationq]Uedgeq]Uheight3Dq]Uvalueq]Uheight2Dq]Ucolorq]Umiss3Dq]Uhueq]uu.

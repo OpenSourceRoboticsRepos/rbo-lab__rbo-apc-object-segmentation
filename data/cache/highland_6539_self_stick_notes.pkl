@@ -1,0 +1,5 @@
+Ä}q(Ucache_filenameqUÅ/home/rico/Documents/PHD/2015/workspace/catkin_ws/src/object_recognition/data/object_cache_new/highland_6539_self_stick_notes.pklqU
+mask_sizesq]U	filenamesq}q(Udataq]Uimageq]Umaskq	]uUnameq
+Uhighland_6539_self_stick_notesqUfeaturesq}q(U
+dist2shelfq]U
+saturationq]Uedgeq]Uheight3Dq]Uvalueq]Uheight2Dq]Ucolorq]Umiss3Dq]Uhueq]uu.
