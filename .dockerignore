@@ -1,0 +1,5 @@
+.git
+data/experiment_results/*
+!data/experiment_results/.gitignore
+results
+*.pyc
